@@ -1,0 +1,5 @@
+name = "doubao-nobel-brunnermeier-liquidity-spiral-systemic-risk-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
